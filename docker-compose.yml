@@ -9,7 +9,7 @@ services:
   command: ["sh", "-c", "npm ci && npm run build -- --watch"]
  
  mapserver:
-  image: golang:1.27.4
+  image: golang:1.27.5
   depends_on:
    - luanti
    - mapserver_frontend
